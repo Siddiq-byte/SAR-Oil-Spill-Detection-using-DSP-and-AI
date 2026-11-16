@@ -1,7 +1,7 @@
 """
 SAR Marine Oil-Spill AI Surveillance (improved version)
 
-Run:  streamlit run sar_oil_spill_app.py
+Run:  python -m streamlit run app.py
 Optional model file: models/trained_sar_model.pkl (sklearn-style, .predict on 4 features)
 """
 import io
