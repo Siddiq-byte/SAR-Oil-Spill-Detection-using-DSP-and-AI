@@ -129,7 +129,7 @@ The dataset is not included in this repository. Download it separately if you wa
 - `train_unet.py` – U-Net training implementation.
 - `train_model.py` – Model training utility.
 - `check_dataset.py` – Dataset verification.
-- `best_unet.pth` – Trained U-Net checkpoint.
+- `models/best_unet.pth – Trained U-Net checkpoint.
 - `trained_sar_model.pkl` – Additional model file.
 - `training_graph.png` – Training graph.
 - `prediction_comparison.png` – Prediction comparison.
